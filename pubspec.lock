@@ -149,10 +149,10 @@ packages:
     dependency: "direct main"
     description:
       name: daily_flutter
-      sha256: caeb438cdad233431d596d11f79ce78ae4166d122c0cb49ded450072b896be60
+      sha256: "831f5ef3fedfb3fed3115887281947421e2c0c0c8d6157af73c6f75156ee7721"
       url: "https://pub.dev"
     source: hosted
-    version: "0.41.0"
+    version: "0.42.0"
   dart_style:
     dependency: transitive
     description:
